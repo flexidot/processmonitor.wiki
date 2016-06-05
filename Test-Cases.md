@@ -1,5 +1,7 @@
 
 **Setup**
 * delete the log file and sqlite db
+**Test**
 * run processmonitor without any command line arguments
-** should not return any errors
+**Expected results
+* should not return any errors
